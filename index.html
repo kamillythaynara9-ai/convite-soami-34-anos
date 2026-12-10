@@ -4,170 +4,196 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Convite · 34 anos da SOAMI-CPOR/SP</title>
-<meta name="description" content="Aniversário de 34 anos da Sociedade Amigos do CPOR/SP, em 25 de setembro de 2026: Formatura às 10h no Quartel do CPOR/SP e Solenidade às 20h no Obelisco do Ibirapuera.">
+<meta name="description" content="Aniversário de 34 anos da Sociedade Amigos do CPOR/SP, em 25 de setembro de 2026: Formatura às 10h no Quartel do CPOR/SP e Solenidade às 20h no Obelisco aos Heróis de 32.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Convite · 34 anos da SOAMI-CPOR/SP">
+<meta property="og:title" content="Você está convidado · 34 anos da SOAMI-CPOR/SP">
 <meta property="og:description" content="25 de setembro de 2026. Formatura às 10h e Solenidade às 20h. Toque para abrir o convite.">
 <meta property="og:image" content="https://convite-soami-34-anos.vercel.app/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="theme-color" content="#1f2a40">
+<meta name="theme-color" content="#142246">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="medalha.png">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
-<!-- Selo dos 34 anos, desenhado uma vez e usado na abertura e na confirmação -->
+<!-- Desenhos tirados da arte do convite: a torre do Quartel, o Obelisco e o verso da medalha -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#e6cf9a"/><stop offset=".5" stop-color="#c6a565"/><stop offset="1" stop-color="#9c7c41"/>
-    </linearGradient>
+    <linearGradient id="luz-obelisco" x1="0" x2="1"><stop offset="0" stop-color="#0d1730"/><stop offset=".62" stop-color="#1f3360"/><stop offset="1" stop-color="#e2bf6e"/></linearGradient>
+    <linearGradient id="ouro-verso" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4dfa3"/><stop offset=".45" stop-color="#d4ab55"/><stop offset="1" stop-color="#9c7130"/></linearGradient>
     <path id="arco-cima" d="M21 74.2 A41.5 41.5 0 1 1 99 74.2"/>
     <path id="arco-baixo" d="M16 76 A46.8 46.8 0 0 0 104 76"/>
   </defs>
-  <symbol id="selo" viewBox="0 0 120 120">
-    <circle cx="60" cy="60" r="58" fill="url(#ouro)"/>
-    <circle cx="60" cy="60" r="52.5" fill="none" stroke="#7d6232" stroke-width=".8"/>
-    <circle cx="60" cy="60" r="31" fill="none" stroke="#7d6232" stroke-width=".8"/>
-    <text font-family="Manrope, sans-serif" font-size="6.6" font-weight="600" letter-spacing="1.15" fill="#5c4622" text-anchor="middle">
-      <textPath href="#arco-cima" startOffset="50%">SOCIEDADE AMIGOS DO CPOR/SP</textPath>
-    </text>
-    <text font-family="Manrope, sans-serif" font-size="7.2" font-weight="600" letter-spacing="2.2" fill="#5c4622" text-anchor="middle">
-      <textPath href="#arco-baixo" startOffset="50%">★ SÃO PAULO ★</textPath>
-    </text>
-    <text x="60" y="67" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="31" font-weight="700" fill="#4a3819" style="font-variant-numeric:lining-nums">34</text>
-    <text x="60" y="78.5" text-anchor="middle" font-family="Manrope, sans-serif" font-size="6.2" font-weight="600" letter-spacing="2.4" fill="#5c4622">ANOS</text>
+  <symbol id="predio" viewBox="0 0 360 230">
+    <path fill="currentColor" d="M180 0h2v26h-2z M172 26h18v6h-18z M168 32h26v44h-26z M160 76h42v6h-42z M164 82h34v30h-34z M70 150 L150 112 H212 L292 150 Z M60 150h242v8H60z M64 158h234v72H64z M40 120h20v110H40z M302 120h20v110h-20z M44 104l6-14 6 14z M306 104l6-14 6 14z M0 190h360v40H0z"/>
+    <g fill="#f3d48c">
+      <path d="M174 40h5v24h-5z M183 40h5v24h-5z"/>
+      <path d="M84 170h10v18H84z M110 170h10v18h-10z M136 170h10v18h-10z M162 170h10v18h-10z M190 170h10v18h-10z M216 170h10v18h-10z M242 170h10v18h-10z M268 170h10v18h-10z"/>
+      <path d="M170 90h22v16h-22z" opacity=".6"/>
+    </g>
+  </symbol>
+  <symbol id="obelisco" viewBox="0 0 120 640">
+    <path fill="url(#luz-obelisco)" d="M53 22 L60 0 L67 22 Z M52 22 H68 L74 420 H46 Z"/>
+    <path fill="#162650" d="M36 420h48v12H36z M32 432h56v110H32z M26 542h68v12H26z M20 554h80v22H20z M12 576h96v24H12z M4 600h112v40H4z"/>
+    <path fill="none" stroke="#e2bf6e" stroke-width="1" opacity=".7" d="M40 444h40v86H40z"/>
+    <path fill="#e2bf6e" opacity=".35" d="M48 470h4v40h-4z M58 466h4v44h-4z M68 470h4v40h-4z"/>
+    <path fill="#e2bf6e" opacity=".9" d="M68 22 L74 420 H72 L67 22 Z"/>
+  </symbol>
+  <symbol id="verso" viewBox="0 0 120 120">
+    <circle cx="60" cy="60" r="59" fill="url(#ouro-verso)"/>
+    <circle cx="60" cy="60" r="53" fill="none" stroke="#7a5822" stroke-width=".9"/>
+    <circle cx="60" cy="60" r="31" fill="none" stroke="#7a5822" stroke-width=".9"/>
+    <text font-family="Montserrat, sans-serif" font-size="6.6" font-weight="600" letter-spacing="1.15" fill="#5a4019" text-anchor="middle"><textPath href="#arco-cima" startOffset="50%">SOCIEDADE AMIGOS DO CPOR/SP</textPath></text>
+    <text font-family="Montserrat, sans-serif" font-size="7" font-weight="600" letter-spacing="2" fill="#5a4019" text-anchor="middle"><textPath href="#arco-baixo" startOffset="50%">★ SÃO PAULO ★</textPath></text>
+    <text x="60" y="67" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="30" font-weight="600" fill="#4a3412">34</text>
+    <text x="60" y="78.5" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="6" font-weight="600" letter-spacing="2.4" fill="#5a4019">ANOS</text>
   </symbol>
 </svg>
 
-<!-- Abertura: o convite chega envolto numa faixa, lacrada com o selo -->
+<!-- Abertura: a medalha dos 96 anos gira como uma moeda -->
 <section id="abertura" class="abertura" aria-label="Convite fechado">
-  <div class="cartao-fechado" id="cartao">
-    <p class="cf-topo">Convite</p>
-    <div class="faixa" aria-hidden="true"></div>
-    <button type="button" class="selo-botao" id="abrir" aria-label="Abrir o convite">
-      <svg viewBox="0 0 120 120"><use href="#selo"/></svg>
+  <p class="ab-topo">SOAMI-CPOR/SP</p>
+  <p class="ab-titulo">Convite<em>34 anos da Sociedade Amigos do CPOR/SP</em></p>
+  <div class="palco">
+    <button type="button" class="moeda" id="moeda" aria-label="Girar a medalha e abrir o convite">
+      <span class="moeda-borda" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <img class="moeda-frente" src="medalha.png" alt="" width="384" height="384" draggable="false">
+      <svg class="moeda-verso" viewBox="0 0 120 120" aria-hidden="true"><use href="#verso"/></svg>
     </button>
-    <p class="cf-pe">SOAMI-CPOR/SP</p>
   </div>
-  <p class="abertura-dica">Toque no selo para abrir</p>
+  <p class="ab-dica">
+    <svg viewBox="0 0 66 22" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M6 14c10 6 44 6 54 0"/><path d="M52 9l8 5-7 6"/></svg>
+    <span>Gire a medalha para abrir</span>
+  </p>
+  <p class="ab-pe">25 · Setembro · 2026</p>
 </section>
+
+<!-- Céu do dia: muda com a rolagem, da aurora à noite -->
+<div class="ceu" aria-hidden="true">
+  <div class="ceu-nascer"></div>
+  <div class="ceu-dia"></div>
+  <div class="ceu-tarde"></div>
+  <div class="ceu-noite"><div class="estrelas" id="estrelas"></div></div>
+  <div class="sol"></div>
+  <div class="lua"></div>
+</div>
+
+<!-- Relógio do dia: trilho dourado das 10h às 20h -->
+<div class="relogio" id="relogio" aria-hidden="true">
+  <span class="relogio-enche"></span>
+  <span class="hora" data-h="10">10h</span>
+  <span class="hora" data-h="20">20h</span>
+</div>
 
 <main id="conteudo">
 
   <!-- Capa -->
-  <section id="capa" class="pagina capa noite">
+  <section id="capa" class="pagina capa claro">
     <div class="capa-corpo">
-      <p class="capa-entidade">Sociedade Amigos do CPOR/SP</p>
-      <p class="capa-convite"><span>Convite</span></p>
-      <h1 class="capa-titulo"><span class="num">34</span><span class="anos">anos</span></h1>
-      <p class="capa-texto">Aniversário da SOAMI-CPOR/SP</p>
-      <p class="capa-data"><span class="dia-semana">Sexta-feira</span>25 de setembro de 2026</p>
+      <p class="rotulo">SOAMI-CPOR/SP</p>
+      <h1>Convite</h1>
+      <p class="capa-sub">Aniversário de 34 anos da Sociedade Amigos do CPOR/SP</p>
+      <p class="capa-data"><span>Sexta-feira</span>25 de setembro de 2026</p>
+      <p class="capa-horas"><span>10h · Formatura</span><span>20h · Solenidade</span></p>
     </div>
-    <button type="button" class="proxima" data-para="mensagem" aria-label="Ler o convite">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    <button type="button" class="proxima" data-para="mensagem" aria-label="Começar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
     </button>
   </section>
 
   <!-- Mensagem -->
   <section id="mensagem" class="pagina mensagem">
-    <div class="mensagem-corpo revelar">
-      <span class="ornamento" aria-hidden="true"></span>
+    <article class="papel revelar">
       <p class="mensagem-texto">O Comandante do Centro de Preparação de Oficiais da Reserva de São Paulo – “Centro Solar dos Andradas”, <b>Coronel Frederico Vieira CABRAL Mendes</b>, e o Presidente da Sociedade Amigos do CPOR/SP, <b>Sr. Douglas Ramos</b>, têm a honra de convidar o(a) Senhor(a) e digníssima família para os eventos de aniversário de 34 anos da SOAMI.</p>
-      <span class="ornamento" aria-hidden="true"></span>
-    </div>
+    </article>
     <button type="button" class="proxima" data-para="manha" aria-label="Ir para a próxima página">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
     </button>
   </section>
 
-  <!-- Manhã: Formatura -->
-  <section id="manha" class="pagina evento" aria-labelledby="manha-titulo">
-    <div class="evento-corpo revelar">
-      <div class="turnos" aria-hidden="true"><span class="ativo">Manhã</span><i></i><span>Noite</span></div>
-      <p class="evento-tipo">Formatura</p>
-      <p class="evento-hora">10h</p>
-      <h2 id="manha-titulo" class="evento-titulo">Em homenagem ao 34º aniversário da Sociedade Amigos do CPOR/SP</h2>
-      <ul class="infos">
-        <li>
-          <a class="local" data-link="maps1" href="#" target="_blank" rel="noopener">
-            <span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s-6.5-5.8-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.2-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg></span>
-            <span class="info-texto"><strong>Quartel do CPOR/SP</strong>Rua Alfredo Pujol, 681 · Santana<em>Como chegar</em></span>
-            <svg class="seta-lado" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-          </a>
-        </li>
-        <li class="traje">
-          <span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 7.5a2 2 0 1 0-2-2M12 7.5v1.5M12 9 3.5 15.5a1 1 0 0 0 .6 1.8h15.8a1 1 0 0 0 .6-1.8L12 9Z"/></svg></span>
-          <div class="info-texto">
-            <strong>Traje</strong>
-            <p class="grupo">Agraciados</p>
-            <p>Militares: 5º A1 ou correspondente</p>
-            <p>Militares da reserva e civis: passeio completo</p>
-            <p class="grupo">Convidados</p>
-            <p>Militares: 9º B2 ou correspondente</p>
-            <p>Militares da reserva e civis: passeio</p>
-          </div>
-        </li>
-      </ul>
+  <!-- 10h: manhã -->
+  <section id="manha" class="pagina momento" aria-labelledby="manha-titulo">
+    <div class="momento-corpo revelar">
+      <span class="num">1</span>
+      <p class="rotulo">Manhã · 10h</p>
+      <h2 id="manha-titulo">Formatura</h2>
+      <p class="linha">Em homenagem ao 34º aniversário da Sociedade Amigos do CPOR/SP</p>
+      <div class="dados">
+        <a class="dado" data-link="maps1" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s-6.5-5.8-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.2-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg>
+          <span><b>Quartel do CPOR/SP</b>Rua Alfredo Pujol, 681 · Santana<em>Como chegar →</em></span>
+        </a>
+        <button type="button" class="dado traje-botao" aria-expanded="false" aria-controls="traje-manha">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 7.5a2 2 0 1 0-2-2M12 7.5v1.5M12 9 3.5 15.5a1 1 0 0 0 .6 1.8h15.8a1 1 0 0 0 .6-1.8L12 9Z"/></svg>
+          <span><b>Traje</b><em class="abre">Ver agraciados e convidados</em></span>
+        </button>
+        <div class="traje" id="traje-manha" hidden>
+          <p class="grupo">Agraciados</p>
+          <p><span>Militares</span>5º A1 ou correspondente</p>
+          <p><span>Militares da reserva e civis</span>Passeio completo</p>
+          <p class="grupo">Convidados</p>
+          <p><span>Militares</span>9º B2 ou correspondente</p>
+          <p><span>Militares da reserva e civis</span>Passeio</p>
+        </div>
+      </div>
     </div>
+    <svg class="predio" viewBox="0 0 360 230" aria-hidden="true"><use href="#predio"/></svg>
     <button type="button" class="proxima" data-para="noite" aria-label="Ir para a próxima página">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
     </button>
   </section>
 
-  <!-- Noite: Solenidade -->
-  <section id="noite" class="pagina evento noite" aria-labelledby="noite-titulo">
-    <div class="evento-corpo revelar">
-      <div class="turnos" aria-hidden="true"><span>Manhã</span><i></i><span class="ativo">Noite</span></div>
-      <p class="evento-tipo">Solenidade</p>
-      <p class="evento-hora">20h</p>
-      <h2 id="noite-titulo" class="evento-titulo">Comemorativa ao 96º aniversário do CPOR/SP e ao 34º aniversário da SOAMI</h2>
-      <ul class="infos">
-        <li>
-          <span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg></span>
-          <span class="info-texto"><strong>Banda Sinfônica do Exército</strong>Participação especial da Banda de Timbales e Clarins do Regimento 9 de Julho</span>
-        </li>
-        <li>
-          <a class="local" data-link="maps2" href="#" target="_blank" rel="noopener">
-            <span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s-6.5-5.8-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.2-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg></span>
-            <span class="info-texto"><strong>Obelisco Mausoléu aos Heróis de 32</strong>Praça Ibrahim Nobre, s/n · Ibirapuera<em>Como chegar</em></span>
-            <svg class="seta-lado" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-          </a>
-        </li>
-        <li class="traje">
-          <span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 7.5a2 2 0 1 0-2-2M12 7.5v1.5M12 9 3.5 15.5a1 1 0 0 0 .6 1.8h15.8a1 1 0 0 0 .6-1.8L12 9Z"/></svg></span>
-          <div class="info-texto">
-            <strong>Traje</strong>
-            <p>Militares: 8º B1 ou correspondente</p>
-            <p>Militares da reserva e civis: passeio</p>
-          </div>
-        </li>
-      </ul>
+  <!-- 20h: noite -->
+  <section id="noite" class="pagina momento claro" aria-labelledby="noite-titulo">
+    <svg class="obelisco" viewBox="0 0 120 640" aria-hidden="true"><use href="#obelisco"/></svg>
+    <div class="momento-corpo revelar">
+      <span class="num">2</span>
+      <p class="rotulo">Noite · 20h</p>
+      <h2 id="noite-titulo">Solenidade</h2>
+      <p class="linha">Comemorativa ao 96º aniversário do CPOR/SP e ao 34º aniversário da SOAMI</p>
+      <div class="dados">
+        <p class="dado">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>
+          <span><b>Banda Sinfônica do Exército</b>Participação especial da Banda de Timbales e Clarins do Regimento 9 de Julho</span>
+        </p>
+        <a class="dado" data-link="maps2" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s-6.5-5.8-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.2-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg>
+          <span><b>Obelisco Mausoléu aos Heróis de 32</b>Praça Ibrahim Nobre, s/n · Ibirapuera<em>Como chegar →</em></span>
+        </a>
+        <button type="button" class="dado traje-botao" aria-expanded="false" aria-controls="traje-noite">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 7.5a2 2 0 1 0-2-2M12 7.5v1.5M12 9 3.5 15.5a1 1 0 0 0 .6 1.8h15.8a1 1 0 0 0 .6-1.8L12 9Z"/></svg>
+          <span><b>Traje</b><em class="abre">Ver o traje</em></span>
+        </button>
+        <div class="traje" id="traje-noite" hidden>
+          <p><span>Militares</span>8º B1 ou correspondente</p>
+          <p><span>Militares da reserva e civis</span>Passeio</p>
+        </div>
+      </div>
     </div>
     <button type="button" class="proxima" data-para="confirmar" aria-label="Ir para a próxima página">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
     </button>
   </section>
 
-  <!-- Confirmação -->
-  <section id="confirmar" class="pagina confirmar" aria-labelledby="confirmar-titulo">
+  <!-- Confirmação, sob o céu da noite -->
+  <section id="confirmar" class="pagina confirmar claro" aria-labelledby="confirmar-titulo">
     <div class="confirmar-corpo">
-      <svg class="confirmar-selo" viewBox="0 0 120 120" aria-hidden="true"><use href="#selo"/></svg>
-      <p class="evento-tipo">Confirmação de presença</p>
-      <h2 id="confirmar-titulo" class="confirmar-titulo">Até 21 de setembro</h2>
-      <p class="prazo" id="prazo" hidden></p>
+      <img class="confirmar-medalha" src="medalha.png" alt="Medalha dos 96 anos do CPOR/SP" width="384" height="384" loading="lazy">
+      <p class="rotulo">Confirmação de presença</p>
+      <h2 id="confirmar-titulo">Até 21 de setembro</h2>
       <div class="confirmar-botoes">
-        <a class="botao cheio" data-link="whatsapp" href="#" target="_blank" rel="noopener">
+        <a class="botao ouro" data-link="whatsapp" href="#" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8.4 19L4 20Z"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.8-2.8l.9-1-1-2L9 8.5Z"/></svg>
           Confirmar pelo WhatsApp
         </a>
-        <a class="botao vazado" data-link="email" href="#">
+        <a class="botao contorno" data-link="email" href="#">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
           Confirmar por e-mail
         </a>

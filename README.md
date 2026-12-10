@@ -2,7 +2,9 @@
 
 Site estático (HTML, CSS e JavaScript), sem instalação. Publicado na Vercel a partir deste repositório: cada alteração salva aqui atualiza o link sozinha.
 
-- `index.html`: textos do convite.
-- `script.js`: no topo, contatos, endereços, data do evento e prazo de confirmação.
+Conceito "O dia da SOAMI": a medalha dos 96 anos gira como moeda para abrir o convite; a rolagem leva o céu da aurora à manhã da Formatura (10h) e à noite da Solenidade (20h), com um trilho dourado marcando as horas.
+
+- `index.html`: textos do convite e os desenhos (torre do Quartel, Obelisco e verso da medalha).
+- `script.js`: no topo, contatos e endereços.
 - `style.css`: cores, fontes e animações.
-- Imagens: `convite.jpg` (arte completa), `og.jpg` (prévia do link no WhatsApp), `favicon.png` e `apple-touch-icon.png`. O selo dos 34 anos é desenhado no próprio `index.html`.
+- Imagens: `medalha.png` (recortada da arte), `convite.jpg` (arte completa), `og.jpg` (prévia do link no WhatsApp), `favicon.png` e `apple-touch-icon.png`.

@@ -5,4 +5,4 @@ Site estático (HTML, CSS e JavaScript), sem instalação. Publicado na Vercel a
 - `index.html`: textos do convite.
 - `script.js`: no topo, contatos, endereços, data do evento e prazo de confirmação.
 - `style.css`: cores, fontes e animações.
-- Imagens: `medalha.png` (recortada da arte), `convite.jpg` (arte completa) e `og.jpg` (prévia do link no WhatsApp).
+- Imagens: `convite.jpg` (arte completa), `og.jpg` (prévia do link no WhatsApp), `favicon.png` e `apple-touch-icon.png`. O selo dos 34 anos é desenhado no próprio `index.html`.

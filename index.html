@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Convite · 34 anos da SOAMI-CPOR/SP</title>
+<meta name="description" content="Aniversário de 34 anos da Sociedade Amigos do CPOR/SP. Formatura às 10h no Quartel do CPOR/SP e Solenidade às 20h no Obelisco do Ibirapuera, em 25 de setembro de 2026.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Convite · Aniversário de 34 anos da SOAMI-CPOR/SP">
+<meta property="og:description" content="25 de setembro de 2026. Formatura às 10h e Solenidade às 20h. Toque para abrir o convite.">
+<meta property="og:image" content="https://convite-soami-34-anos.vercel.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta name="theme-color" content="#081127">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="medalha.png">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- Abertura: a medalha dos 96 anos do CPOR/SP -->
+<section id="abertura" class="abertura" aria-label="Convite fechado">
+  <p class="abertura-topo">SOAMI-CPOR/SP · 34 anos</p>
+  <button type="button" class="medalha-botao" id="abrir" aria-label="Abrir o convite">
+    <img src="medalha.png" alt="" width="378" height="378">
+  </button>
+  <p class="abertura-dica">Toque na medalha para abrir</p>
+</section>
+
+<main id="conteudo">
+
+  <!-- Capa -->
+  <section id="capa" class="pagina capa">
+    <div class="moldura" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="capa-escudos">
+      <img src="escudo-cpor.png" alt="Distintivo do CPOR/SP" width="306" height="405">
+      <img src="escudo-soami.png" alt="Distintivo da SOAMI-CPOR/SP" width="289" height="397">
+    </div>
+    <p class="capa-nome">SOAMI-CPOR/SP</p>
+    <p class="capa-data"><span aria-hidden="true">★</span> 25 de setembro de 2026 <span aria-hidden="true">★</span></p>
+    <h1 class="capa-titulo">Convite</h1>
+    <p class="capa-sub">Aniversário de 34 anos</p>
+    <p class="capa-falta" id="falta" hidden></p>
+    <button type="button" class="proxima" data-para="mensagem" aria-label="Ler o convite">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
+    </button>
+  </section>
+
+  <!-- Mensagem -->
+  <section id="mensagem" class="pagina mensagem">
+    <article class="quadro revelar">
+      <p class="mensagem-texto">O Comandante do Centro de Preparação de Oficiais da Reserva de São Paulo (CPOR/SP) – “Centro Solar dos Andradas”, <b>Coronel Frederico Vieira CABRAL Mendes</b>, e o Presidente da Sociedade Amigos do CPOR/SP (SOAMI), <b>Sr. Douglas Ramos</b>, têm a honra de convidar o(a) Senhor(a) e digníssima família para os eventos de aniversário de 34 anos da SOAMI.</p>
+    </article>
+    <button type="button" class="proxima" data-para="formatura" aria-label="Ir para a próxima página">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
+    </button>
+  </section>
+
+  <!-- Atividade 1 -->
+  <section id="formatura" class="pagina atividade" aria-labelledby="formatura-titulo">
+    <div class="linha-do-dia" aria-hidden="true"><span class="marco ativo">10h</span><span class="trilho"></span><span class="marco">20h</span></div>
+    <div class="atividade-corpo revelar">
+      <p class="hora">10h</p>
+      <h2 id="formatura-titulo" class="atividade-titulo">Formatura em homenagem ao 34º aniversário da Sociedade Amigos do CPOR/SP</h2>
+      <div class="bloco">
+        <p class="bloco-rotulo">Local</p>
+        <p class="bloco-texto">Quartel do CPOR/SP<br>Rua Alfredo Pujol, 681 · Santana</p>
+        <div class="rotas">
+          <a class="rota" data-link="maps1" href="#" target="_blank" rel="noopener">Google Maps</a>
+          <a class="rota" data-link="waze1" href="#" target="_blank" rel="noopener">Waze</a>
+        </div>
+      </div>
+      <div class="bloco traje">
+        <p class="bloco-rotulo">Traje</p>
+        <div class="traje-grupos">
+          <div>
+            <p class="traje-quem">Agraciados</p>
+            <dl><dt>Militares</dt><dd>5º A1 ou correspondente</dd><dt>Militares da reserva e civis</dt><dd>Passeio completo</dd></dl>
+          </div>
+          <div>
+            <p class="traje-quem">Convidados</p>
+            <dl><dt>Militares</dt><dd>9º B2 ou correspondente</dd><dt>Militares da reserva e civis</dt><dd>Passeio</dd></dl>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="proxima" data-para="solenidade" aria-label="Ir para a próxima página">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
+    </button>
+  </section>
+
+  <!-- Atividade 2 -->
+  <section id="solenidade" class="pagina atividade" aria-labelledby="solenidade-titulo">
+    <div class="linha-do-dia" aria-hidden="true"><span class="marco feito">10h</span><span class="trilho cheio"></span><span class="marco ativo">20h</span></div>
+    <div class="atividade-corpo revelar">
+      <p class="hora">20h</p>
+      <h2 id="solenidade-titulo" class="atividade-titulo">Solenidade comemorativa ao 96º aniversário do CPOR/SP e 34º aniversário da SOAMI</h2>
+      <div class="bloco">
+        <p class="bloco-rotulo">Programação</p>
+        <p class="bloco-texto">Apresentação da Banda Sinfônica do Exército<br><span class="suave">Participação especial: Banda de Timbales e Clarins do Regimento 9 de Julho</span></p>
+      </div>
+      <div class="bloco">
+        <p class="bloco-rotulo">Local</p>
+        <p class="bloco-texto">Obelisco Mausoléu aos Heróis de 32<br>Praça Ibrahim Nobre, s/n · Ibirapuera</p>
+        <div class="rotas">
+          <a class="rota" data-link="maps2" href="#" target="_blank" rel="noopener">Google Maps</a>
+          <a class="rota" data-link="waze2" href="#" target="_blank" rel="noopener">Waze</a>
+        </div>
+      </div>
+      <div class="bloco traje">
+        <p class="bloco-rotulo">Traje</p>
+        <dl class="em-linha"><dt>Militares</dt><dd>8º B1 ou correspondente</dd><dt>Militares da reserva e civis</dt><dd>Passeio</dd></dl>
+      </div>
+    </div>
+    <button type="button" class="proxima" data-para="confirmar" aria-label="Ir para a próxima página">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
+    </button>
+  </section>
+
+  <!-- Confirmação -->
+  <section id="confirmar" class="pagina confirmar" aria-labelledby="confirmar-titulo">
+    <img class="confirmar-medalha" src="medalha.png" alt="Medalha dos 96 anos do CPOR/SP, Escola de Líderes" width="378" height="378" loading="lazy">
+    <p class="rotulo">Confirmação de presença</p>
+    <h2 id="confirmar-titulo" class="confirmar-titulo">Até 21 de setembro</h2>
+    <p class="prazo" id="prazo"></p>
+    <div class="confirmar-botoes">
+      <a class="botao ouro" data-link="whatsapp" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8.4 19L4 20Z"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.8-2.8l.9-1-1-2L9 8.5Z"/></svg>
+        Confirmar pelo WhatsApp
+      </a>
+      <a class="botao contorno" data-link="email" href="#">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+        Confirmar por e-mail
+      </a>
+    </div>
+    <p class="contatos"><span id="whatsapp-texto"></span> · <span id="email-texto"></span></p>
+    <footer class="rodape">
+      <div class="rodape-escudos" aria-hidden="true"><img src="escudo-cpor.png" alt="" width="306" height="405" loading="lazy"><img src="escudo-soami.png" alt="" width="289" height="397" loading="lazy"></div>
+      <p>Sociedade Amigos do CPOR/SP<br>Centro de Preparação de Oficiais da Reserva de São Paulo</p>
+      <a href="convite.jpg" target="_blank" rel="noopener">Ver o convite em imagem</a>
+    </footer>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
